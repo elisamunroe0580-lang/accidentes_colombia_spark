@@ -1,0 +1,13 @@
+accidentes_colombia_spark/
+│
+├── datos/
+│   └── accidentes_colombia.csv     # Dataset descargado de Datos Abiertos
+│
+├── src/
+│   ├── batch_processing.py         # Código Spark para procesamiento en batch
+│   ├── streaming_kafka.py          # Código Spark Streaming + Kafka
+│   └── utils.py                    # Funciones de limpieza
+│
+├── requirements.txt                # Librerías necesarias
+├── README.md                       # Explicación del proyecto
+└── .gitignore                      # Archivos a excluir de Git
